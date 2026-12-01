@@ -1,18 +1,18 @@
-<!-- TODO before making the repository public: replace every href="TODO" / (TODO) link below (Paper, Poster, Slides). -->
+<!-- TODO before making the repository public: replace every href="TODO" link below (Slides). -->
 
 # SSD: Shell-Guided Spherical Diffusion for Molecular Geometry Generation
 <p align="center">
     Yun-Yen Chuang<sup>1,2</sup> · Chen-Sheng Gu<sup>1,2</sup> · Hung-Min Hsu<sup>3</sup> · Kevin Lin<sup>4</sup> · Ray-I Chang<sup>2</sup><br>
     <sup>1</sup>Maxora AI &nbsp; <sup>2</sup>National Taiwan University &nbsp; <sup>3</sup>University of Washington &nbsp; <sup>4</sup>Microsoft<br>
     <a href="https://shelldiffusion.github.io/SSD-ShellDiffusion/">[Project Page]</a>
-    <a href="TODO">[Paper]</a>
-    <a href="TODO">[Poster]</a>
+    <a href="https://openreview.net/pdf?id=EauF7XR2Tz">[Paper]</a>
+    <a href="https://neurips.cc/virtual/2026/loc/sydney/poster/154313">[NeurIPS Poster]</a>
     <a href="TODO">[Slide]</a>
     <a href="https://zenodo.org/records/18398184">[Data &amp; Checkpoints]</a>
 </p>
 
 ## Our Paper at NeurIPS 2026
-This project is based on our paper accepted at the [40th Conference on Neural Information Processing Systems (NeurIPS 2026)](https://neurips.cc/), titled **"SSD: Shell-Guided Spherical Diffusion for Molecular Geometry Generation"**. You can find the paper [here](TODO).
+This project is based on our paper accepted at the [40th Conference on Neural Information Processing Systems (NeurIPS 2026)](https://neurips.cc/), titled **"SSD: Shell-Guided Spherical Diffusion for Molecular Geometry Generation"**. You can find the paper on [OpenReview](https://openreview.net/forum?id=EauF7XR2Tz).
 
 ## SSD
 <p align="center">
@@ -292,7 +292,8 @@ If you find this work useful, please cite:
   title     = "{SSD}: Shell-Guided Spherical Diffusion for Molecular Geometry Generation",
   author    = {Chuang, Yun-Yen and Gu, Chen-Sheng and Hsu, Hung-Min and Lin, Kevin and Chang, Ray-I},
   booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
-  year      = {2026}
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=EauF7XR2Tz}
 }
 ```
 
